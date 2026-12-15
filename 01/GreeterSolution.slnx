@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../Greeter/Greeter.vcxproj" Id="bccf048c-435c-4527-bbd8-0c9bbe029ec2" />
+  <Project Path="../GreeterApp/GreeterApp.vcxproj" Id="090cf890-7442-4471-a15b-75c609fa2aaf" />
+  <Project Path="GreeterSolution.vcxproj" Id="49c4dddf-128a-44da-8ec2-a7387bbebefb" />
+</Solution>
