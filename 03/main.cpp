@@ -1,0 +1,20 @@
+#include <iostream>
+#include <string>
+#include "Leaver.h"
+#include <Windows.h>
+
+int main()
+
+{
+    SetConsoleCP(1251);
+    SetConsoleOutputCP(1251);
+
+    std::string name;
+    std::cout << "¬ведите им€ : ";
+    std::getline(std::cin, name);
+
+    Leaver leaver;
+    std::cout << leaver.leave(name) << std::endl;
+
+    return 0;
+}
